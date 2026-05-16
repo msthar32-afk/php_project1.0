@@ -1,0 +1,5 @@
+admin portal username>>admin
+             password>>asd123
+
+user portal  username>>test@gmail.com
+             password>>admin123
